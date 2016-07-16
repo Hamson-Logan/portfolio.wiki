@@ -1,0 +1,14 @@
+what is an activity diagram?
+
+Activity diagram are graphical representations of actions and workflows. The neat thing about these diagrams is that they also support the ability to show the choice you might make. Activity diagrams are drawn very simplify they are constructed using a very limited number of shapes which are connected with arrows. some of the shapes used in the diagrams are, rounded rectangles which are used to represent actions that will happen, diamonds are used to represent decisions that will happen in the diagram. bars are used to represent ether when an activity splits into two concurrent activities or when that ends and they come back together. a black dot is used to show where the chart begins and a black dot with a circle around it to show the end of the chart, along the way arrows are used to show direction of travel through out the chart.
+diamonds represent decisions;
+bars represent the start (split) or end (join) of concurrent activities;
+a black circle represents the start (initial state) of the workflow;
+an encircled black circle represents the end (final state).
+Arrows run from the start towards the end and represent the order in which activities happen.
+
+Activity diagrams may be regarded as a form of flowchart. Typical flowchart techniques lack constructs for expressing concurrency.[5] However, the join and split symbols in activity diagrams only resolve this for simple cases; the meaning of the model is not clear when they are arbitrarily combined with decisions or loops.
+
+While in UML 1.x, activity diagrams were a specialized form of state diagrams,[6] in UML 2.x, the activity diagrams were reformalized to be based on Petri net-like semantics, increasing the scope of situations that can be modeled using activity diagrams.[7] These changes cause many UML 1.x activity diagrams to be interpreted differently in UML 2.x.
+
+UML activity diagrams in version 2.x can be used in various domains, e.g. in design of embedded systems. It is possible to verify such a specification using model checking technique/*The following is an example of an activity diagram for order management system. In the diagram four activities are identified which are associated with conditions. One important point should be clearly understood that an activity diagram cannot be exactly matched with the code. The activity diagram is made to understand the flow of activities and mainly used by the business users.
