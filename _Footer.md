@@ -1,1 +1,1 @@
-![](https://drive.google.com/open?id=0B0BiHgpT2YB4VklPR3l6N0VjVlE)
+Example of Activity Diagram
