@@ -1,4 +1,6 @@
-model-view-controller is a methodology That reuses object code, this significantly reduces the time it takes to develop applications with user interfaces.
+What is a model-view-controller?
+
+Model-view-controller is a methodology That reuses object code, this significantly reduces the time it takes to develop applications with user interfaces.
 
 There are three main components or objects to be used in software development:
 
