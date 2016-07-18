@@ -11,14 +11,29 @@ Json is unlike XML in that unlike XML Json doesn't use end tag. Json is also a l
 
 `Json Example of an three object array.
 
-{"employees":[
+{"Flashcards":[
 
-    {"firstName":"John", "lastName":"Doe"},
+    {"321 + 123 = ", "444"},
 
-    {"firstName":"Anna", "lastName":"Smith"},
+    {"100 + 500 = ", "600"},
 
-    {"firstName":"Peter", "lastName":"Jones"}
+    {"345 + 1000 = ", "1345"}
 ]}
 
-.
+`
+
+
+And here is one in XML.
+
+`<flashcard>
+    <flashcard>
+        <question>321 + 123 = </question> <answer>444</answer>
+    </flsahcards>
+    <flashcard>
+        <question>100 + 500 = </question> <answer>600</answer>
+    </flsahcards>
+   <flashcard>
+        <question>345 + 1000 = </question> <answer>1345</answer>
+    </flsahcards>
+</flsahcards>
 `
