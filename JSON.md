@@ -10,6 +10,7 @@ programming languages.
 Json is unlike XML in that unlike XML Json doesn't use end tag. Json is also a lot quicker to read and write and Json can use arrays. The biigest advantage that Json has over XML is can be parsed by a standard JavaScript function where as XML has a XML parser it has to use.
 
 `
+
 {"employees":[
 
     {"firstName":"John", "lastName":"Doe"},
@@ -19,4 +20,5 @@ Json is unlike XML in that unlike XML Json doesn't use end tag. Json is also a l
     {"firstName":"Peter", "lastName":"Jones"}
 
 ]}
+
 `
