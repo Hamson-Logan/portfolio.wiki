@@ -1,0 +1,6 @@
+####What is a Use Case Diagram?
+
+When you get down to it a use case diagram is just a representation of how the user and the system interact, depending on what kind of user they are. A use case diagram can be used to identify the different types of users that will use the  system  or program and the different way in which they will use the program or system. The use case diagram is a great way for you to look at the all the types of user's so you can get an idea on how to best setup the program for each of the users. a good example of a use case diagram ilearn here we have at least three kinds of users that each need different kinds of access to the information stored there. you have students that need scess to there school work but not to the other people in the class where as the teacher needs to be able to grade the work of the student and finally we have technicians only need access to the code to.
+
+
+
