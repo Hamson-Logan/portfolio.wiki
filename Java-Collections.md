@@ -4,7 +4,7 @@ The Java Collections Framework is a collection of interfaces and classes which h
 
 A List or also called sequence is an ordered Collection of data. A lists may contain duplicate elements and they can be inserted or accessed by their place in the list using the lists index.
 
-#####Set
+####Set
 
 A Set unlike a list cannot contain duplicate data much like a run in a card game must have diffrent card numbers and cannot contain cards of the save value.
 
