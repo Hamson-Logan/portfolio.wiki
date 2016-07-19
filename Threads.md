@@ -9,8 +9,9 @@ Runnable represent a task in Java which is done by a Thread. java.lang.Runnable 
 ####What is Executor in Java?
 
 
-The Executor is a framework that provides is a implementation of the java.util.concurrent.Executor interface, The 
+The Executor is a framework that provides is a implementation of the java.util.concurrent.
 
-A Handler allows you to send and process Message and Runnable objects associated with a thread's MessageQueue. Each Handler instance is associated with a single thread and that thread's message queue. When you create a new Handler, it is bound to the thread / message queue of the thread that is creating it -- from that point on, it will deliver messages and runnables to that message queue and execute them as they come out of the message queue.
 
-There are two main uses for a Handler: (1) to schedule messages and runnables to be executed as some point in the future; and (2) to enqueue an action to be performed on a different thread than your own.
+####What is a Handler in java?
+Handlers are there to let you send and use Message objects and Runnable objects that are associated with a thread's message queue. every Handler instance  has a single thread and that thread's message queue that it is tied too. new Handlers are bound to and have the same thread and message queue of the the one that they were created in.
+
